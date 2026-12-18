@@ -1,0 +1,50 @@
+  resume_screening_task:
+
+    description: >
+      Inputs:
+      **candidate_resume:** {candidate_resume}
+      **job_title:** {job_title}
+      **job_description:** {job_description}
+      **required_skills:** {required_skills}
+      
+      
+      Task:
+      Follow these steps:
+
+      1. Extract the candidate's technical skills and soft skills
+         from the resume. Identify relevant qualifications,
+         education, and work experience.
+
+      2. Compare the candidate's extracted skills, qualifications,
+         and experience against the job description and required
+         skills. Identify the candidate's strengths and missing
+         skills, then calculate a compatibility score from 0 to 100.
+
+      3. Recommend one of the following:
+         - "proceed": Strong match, invite the candidate to interview.
+         - "hold": Partial match, requires human review.
+         - "reject": Weak match.
+
+         Write a short 2-3 sentence summary justifying the score
+         and recommendation.
+
+      Ensure that all evaluations are objective and based only
+      on the information provided in the resume and job requirements.
+      Do not invent skills, qualifications, or experience.
+
+    expected_output: >
+      Return ONLY a valid JSON object.
+      Do NOT wrap the response in JSON code fences.
+      Start directly with the opening curly brace.
+
+      {
+        "score": 85,
+        "extracted_technical_skills": ["Python", "Django", "SQL"],
+        "extracted_soft_skills": ["Communication", "Teamwork"],
+        "strengths": ["Strong Python experience", "Relevant work experience"],
+        "missing_skills": ["Docker"],
+        "recommendation": "proceed",
+        "Summary": "The candidate demonstrates strong technical skills and relevant experience. The profile closely matches the job requirements, making the candidate suitable for an interview."
+      }
+
+    agent: resume_screening_agent
