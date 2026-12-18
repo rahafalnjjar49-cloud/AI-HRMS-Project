@@ -7,7 +7,7 @@ from .interview_session import InterviewSession
 class AnswerEvaluation(models.Model):
 
     class Recommendation(models.TextChoices):
-        HIRE = "hire", "Hire"
+        HIRE = "proceed", "Proceed"
         HOLD = "hold", "Hold for Review"
         REJECT = "reject", "Reject"
 

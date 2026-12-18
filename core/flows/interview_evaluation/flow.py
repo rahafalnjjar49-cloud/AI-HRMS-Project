@@ -10,7 +10,7 @@ from .schema import InterviewEvaluationState
 
 logger = logging.getLogger(__name__)
 
-VALID_RECOMMENDATIONS = {"hire", "hold", "reject"}
+VALID_RECOMMENDATIONS = {"proceed", "hold", "reject"}
 
 SCREENING_WEIGHT = 0.4
 INTERVIEW_WEIGHT = 0.6

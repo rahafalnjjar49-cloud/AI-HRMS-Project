@@ -37,7 +37,7 @@ answer_evaluation_task:
       "interview_score": 72,
       "strengths": ["..."],
       "concerns": ["..."],
-      "recommendation": "hire | hold | reject",
+      "recommendation": "proceed | hold | reject",
       "summary": "two or three sentences"
     }
 
